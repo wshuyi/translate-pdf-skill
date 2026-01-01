@@ -1,0 +1,12 @@
+{
+  "name": "translate-pdf",
+  "version": "1.0.0",
+  "description": "Translate PDF documents to any language while preserving original structure, layout, and styling",
+  "author": {
+    "name": "wshuyi"
+  },
+  "repository": "https://github.com/wshuyi/translate-pdf-skill",
+  "license": "MIT",
+  "keywords": ["pdf", "translate", "translation", "multilingual", "document"],
+  "platforms": ["macos", "linux", "windows"]
+}
